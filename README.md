@@ -8,14 +8,14 @@
 
 ## 下载
 
-请从 [Releases](https://github.com/JumpX/1xhs-downloads/releases) 下载最新版本。
+请从 [Releases](https://github.com/JumpX-Labs/1xhs-downloads/releases) 下载最新版本。
 
 固定下载链接：
 
-- Mac Apple Silicon：<https://github.com/JumpX/1xhs-downloads/releases/latest/download/1xhs-mac-arm64.dmg>
-- Mac Intel：<https://github.com/JumpX/1xhs-downloads/releases/latest/download/1xhs-mac-x64.dmg>
-- Windows x64：<https://github.com/JumpX/1xhs-downloads/releases/latest/download/1xhs-win-x64.zip>
-- 校验文件：<https://github.com/JumpX/1xhs-downloads/releases/latest/download/SHA256SUMS.txt>
+- Mac Apple Silicon：<https://github.com/JumpX-Labs/1xhs-downloads/releases/latest/download/1xhs-mac-arm64.dmg>
+- Mac Intel：<https://github.com/JumpX-Labs/1xhs-downloads/releases/latest/download/1xhs-mac-x64.dmg>
+- Windows x64：<https://github.com/JumpX-Labs/1xhs-downloads/releases/latest/download/1xhs-win-x64.zip>
+- 校验文件：<https://github.com/JumpX-Labs/1xhs-downloads/releases/latest/download/SHA256SUMS.txt>
 
 ## 选择哪个版本
 
@@ -41,4 +41,3 @@
 ## 许可
 
 1xhs 为专有软件。详见 [EULA.md](EULA.md)。
-
