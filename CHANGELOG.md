@@ -5,8 +5,11 @@
 - 补齐首次使用新手引导和“先选目标，再推荐策略”的建任务流程。
 - 策略选择与启动确认页展示允许动作、截流状态和风险提示。
 - 新增 Source Collect 取材入口和最小线索池能力。
+- Source Collect 支持多关键词均衡采集；资产库补充采集显式选择账号，并可按来源目标筛选。
+- 内容素材区将“选题”明确为内容选题建议，避免与获客线索和低频触达混用。
 - active_hours 支持账号级工作时间等待/停靠，Coffee Break 支持运行态休息状态。
 - 修复 Shadow/Lurker/Warmup 策略边界、截流 fail-closed、本地评论红线、debugger 评论旁路和策略 YAML 读取漂移等安全问题。
+- 更新客户端“使用手册”入口链接。
 - 发布包继续提供 Mac Apple Silicon、Mac Intel 和 Windows x64 zip。
 
 ## v0.1.0
